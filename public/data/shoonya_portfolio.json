@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30 15:08:43",
+  "last_updated": "2026-12-01 03:20:43",
   "account_summary": {
     "client_id": "FN237119",
     "initial_capital": 60000.0,
@@ -73,7 +73,7 @@
       "Product": "CNC Delivery (AI & EV IMMUNE FINALIST)",
       "Entry_Price": 4355.0,
       "Invested_Value": 0.0,
-      "CMP": 4429.2,
+      "CMP": 4362.8,
       "Current_Value": 0.0,
       "Unrealized_PnL": 0.0,
       "Target_Price": 4528.19,
@@ -127,7 +127,7 @@
       "Intrinsic_Value": 969.7,
       "MoS_Pct": 21.9,
       "Stop_Loss": 0.0,
-      "PE": 13.1,
+      "PE": 12.9,
       "Ex_Cash_PE": 14.6,
       "Avg_ROCE_Pct": 20.5,
       "Latest_ROCE_Pct": 24.5,
@@ -167,14 +167,14 @@
       "Product": "CNC Delivery (AI & EV IMMUNE FINALIST)",
       "Entry_Price": 1037.0,
       "Invested_Value": 0.0,
-      "CMP": 1054.05,
+      "CMP": 1059.9,
       "Current_Value": 0.0,
       "Unrealized_PnL": 0.0,
       "Target_Price": 1111.45,
       "Intrinsic_Value": 1111.45,
       "MoS_Pct": 6.7,
       "Stop_Loss": 0.0,
-      "PE": 18.4,
+      "PE": 18.3,
       "Ex_Cash_PE": 14.5,
       "Avg_ROCE_Pct": 22.5,
       "Latest_ROCE_Pct": 18.5,
@@ -221,7 +221,7 @@
       "Intrinsic_Value": 1172.42,
       "MoS_Pct": 24.3,
       "Stop_Loss": 0.0,
-      "PE": 12.1,
+      "PE": 11.8,
       "Ex_Cash_PE": 14.4,
       "Avg_ROCE_Pct": 17.0,
       "Latest_ROCE_Pct": 19.4,
@@ -308,7 +308,7 @@
       "Product": "CNC Delivery (AI & EV IMMUNE FINALIST)",
       "Entry_Price": 707.0,
       "Invested_Value": 0.0,
-      "CMP": 640.2,
+      "CMP": 637.25,
       "Current_Value": 0.0,
       "Unrealized_PnL": 0.0,
       "Target_Price": 551.92,
@@ -526,5 +526,5 @@
       "Reason": "Consolidated-vs-Standalone Freeze & Q1 Margin Drop: Consolidated page froze at Mar 2025; live Standalone FY26/TTM PAT fell -9.8% (\u20b9297 Cr \u2192 \u20b9287 Cr \u2192 \u20b9268 Cr) and Q1 Jun 2026 PAT dropped -35.7% YoY."
     }
   ],
-  "last_scuttlebutt_sync": "2026-11-30 15:08:43"
+  "last_scuttlebutt_sync": "2026-12-01 03:20:44"
 }
