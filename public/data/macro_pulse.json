@@ -1,14 +1,14 @@
 {
-  "last_updated": "2026-12-04 21:16:04 IST",
+  "last_updated": "2026-12-07 14:58:30 IST",
   "brent_crude": {
-    "value": 91.57,
+    "value": 92.4,
     "unit": "USD/bbl",
     "percentile_10yr": 94.0,
     "verdict": "ELEVATED",
-    "trend": "-6.8% 1-MoM"
+    "trend": "-6.0% 1-MoM"
   },
   "us_10y": {
-    "value": 5.02,
+    "value": 5.03,
     "unit": "%",
     "percentile_10yr": 99.3,
     "verdict": "RESTRICTIVE",
@@ -22,18 +22,18 @@
     "trend": "Anchored Domestic Cost of Capital"
   },
   "dxy": {
-    "value": 104.92,
+    "value": 104.68,
     "unit": "Index",
     "percentile_10yr": 61.1,
     "verdict": "STRONG DOLLAR",
-    "trend": "+3.3% 1-MoM"
+    "trend": "+2.3% 1-MoM"
   },
   "usdinr": {
-    "value": 92.96,
+    "value": 92.71,
     "unit": "INR",
     "percentile_10yr": 98.5,
     "verdict": "TAILWIND FOR EXPORTERS",
-    "trend": "-1.6% 1-MoM"
+    "trend": "-1.9% 1-MoM"
   },
   "fii_dii_history": [
     {
@@ -6018,22 +6018,13 @@
     }
   ],
   "nifty_50": {
-    "value": 25648.5,
+    "value": 25921.2,
     "unit": "Index",
     "percentile_10yr": 75.0,
     "verdict": "CONSOLIDATION",
-    "trend": "+4.5% 1-MoM"
+    "trend": "+3.6% 1-MoM"
   },
   "daily_chart_history": [
-    {
-      "Date": "2025-01-03",
-      "Brent": 76.51,
-      "US10Y": 4.6,
-      "DXY": 108.95,
-      "USDINR": 85.8,
-      "Nifty50": 24004.8,
-      "IndiaGSec": 6.72
-    },
     {
       "Date": "2025-01-06",
       "Brent": 76.3,
@@ -10518,11 +10509,20 @@
     },
     {
       "Date": "2026-12-04",
-      "Brent": 91.57,
+      "Brent": 91.63,
       "US10Y": 5.02,
-      "DXY": 104.92,
-      "USDINR": 92.96,
-      "Nifty50": 25648.5,
+      "DXY": 104.9,
+      "USDINR": 92.25,
+      "Nifty50": 25698.9,
+      "IndiaGSec": 6.89
+    },
+    {
+      "Date": "2026-12-07",
+      "Brent": 92.4,
+      "US10Y": 5.03,
+      "DXY": 104.68,
+      "USDINR": 92.71,
+      "Nifty50": 25921.2,
       "IndiaGSec": 6.89
     }
   ],
