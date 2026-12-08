@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07 14:58:48",
+  "last_updated": "2026-12-08 02:41:34",
   "account_summary": {
     "client_id": "FN237119",
     "initial_capital": 60000.0,
@@ -73,7 +73,7 @@
       "Product": "CNC Delivery (AI & EV IMMUNE FINALIST)",
       "Entry_Price": 4355.0,
       "Invested_Value": 0.0,
-      "CMP": 4618.5,
+      "CMP": 4501.8,
       "Current_Value": 0.0,
       "Unrealized_PnL": 0.0,
       "Target_Price": 4528.19,
@@ -120,7 +120,7 @@
       "Product": "CNC Delivery (AI & EV IMMUNE FINALIST)",
       "Entry_Price": 757.0,
       "Invested_Value": 0.0,
-      "CMP": 657.7,
+      "CMP": 677.15,
       "Current_Value": 0.0,
       "Unrealized_PnL": 0.0,
       "Target_Price": 969.7,
@@ -214,7 +214,7 @@
       "Product": "CNC Delivery (AI & EV IMMUNE FINALIST)",
       "Entry_Price": 888.0,
       "Invested_Value": 0.0,
-      "CMP": 787.3,
+      "CMP": 779.9,
       "Current_Value": 0.0,
       "Unrealized_PnL": 0.0,
       "Target_Price": 1172.42,
@@ -261,7 +261,7 @@
       "Product": "CNC Delivery (AI & EV IMMUNE FINALIST)",
       "Entry_Price": 1256.0,
       "Invested_Value": 0.0,
-      "CMP": 1343.3,
+      "CMP": 1320.7,
       "Current_Value": 0.0,
       "Unrealized_PnL": 0.0,
       "Target_Price": 1224.8,
@@ -308,7 +308,7 @@
       "Product": "CNC Delivery (AI & EV IMMUNE FINALIST)",
       "Entry_Price": 707.0,
       "Invested_Value": 0.0,
-      "CMP": 647.0,
+      "CMP": 655.3,
       "Current_Value": 0.0,
       "Unrealized_PnL": 0.0,
       "Target_Price": 551.92,
@@ -355,7 +355,7 @@
       "Product": "CNC Delivery (AI & EV IMMUNE FINALIST)",
       "Entry_Price": 1200.0,
       "Invested_Value": 0.0,
-      "CMP": 1130.5,
+      "CMP": 1135.0,
       "Current_Value": 0.0,
       "Unrealized_PnL": 0.0,
       "Target_Price": 1203.17,
@@ -402,7 +402,7 @@
       "Product": "CNC Delivery (AI & EV IMMUNE FINALIST)",
       "Entry_Price": 3289.0,
       "Invested_Value": 0.0,
-      "CMP": 3362.6,
+      "CMP": 3261.8,
       "Current_Value": 0.0,
       "Unrealized_PnL": 0.0,
       "Target_Price": 3038.67,
@@ -526,5 +526,5 @@
       "Reason": "Consolidated-vs-Standalone Freeze & Q1 Margin Drop: Consolidated page froze at Mar 2025; live Standalone FY26/TTM PAT fell -9.8% (\u20b9297 Cr \u2192 \u20b9287 Cr \u2192 \u20b9268 Cr) and Q1 Jun 2026 PAT dropped -35.7% YoY."
     }
   ],
-  "last_scuttlebutt_sync": "2026-12-07 14:58:48"
+  "last_scuttlebutt_sync": "2026-12-08 02:41:34"
 }
