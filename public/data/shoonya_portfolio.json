@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11 20:40:42",
+  "last_updated": "2026-12-12 06:14:10",
   "account_summary": {
     "client_id": "FN237119",
     "initial_capital": 60000.0,
@@ -33,7 +33,7 @@
       "Intrinsic_Value": 575.04,
       "MoS_Pct": -20.9,
       "Stop_Loss": 0.0,
-      "PE": 35.5,
+      "PE": 35.2,
       "Ex_Cash_PE": 34.4,
       "Avg_ROCE_Pct": 46.5,
       "Latest_ROCE_Pct": 47.0,
@@ -174,7 +174,7 @@
       "Intrinsic_Value": 1111.45,
       "MoS_Pct": 6.7,
       "Stop_Loss": 0.0,
-      "PE": 19.5,
+      "PE": 19.6,
       "Ex_Cash_PE": 14.5,
       "Avg_ROCE_Pct": 22.5,
       "Latest_ROCE_Pct": 18.5,
@@ -268,7 +268,7 @@
       "Intrinsic_Value": 1224.8,
       "MoS_Pct": -2.5,
       "Stop_Loss": 0.0,
-      "PE": 31.0,
+      "PE": 30.9,
       "Ex_Cash_PE": 31.3,
       "Avg_ROCE_Pct": 20.5,
       "Latest_ROCE_Pct": 31.6,
@@ -315,7 +315,7 @@
       "Intrinsic_Value": 551.92,
       "MoS_Pct": -28.1,
       "Stop_Loss": 0.0,
-      "PE": 34.1,
+      "PE": 35.1,
       "Ex_Cash_PE": 33.3,
       "Avg_ROCE_Pct": 24.0,
       "Latest_ROCE_Pct": 29.6,
@@ -362,7 +362,7 @@
       "Intrinsic_Value": 1203.17,
       "MoS_Pct": 0.3,
       "Stop_Loss": 0.0,
-      "PE": 28.4,
+      "PE": 28.7,
       "Ex_Cash_PE": 30.7,
       "Avg_ROCE_Pct": 38.5,
       "Latest_ROCE_Pct": 42.4,
@@ -409,7 +409,7 @@
       "Intrinsic_Value": 3038.67,
       "MoS_Pct": -8.2,
       "Stop_Loss": 0.0,
-      "PE": 32.1,
+      "PE": 31.8,
       "Ex_Cash_PE": 33.0,
       "Avg_ROCE_Pct": 27.0,
       "Latest_ROCE_Pct": 26.6,
@@ -526,5 +526,5 @@
       "Reason": "Consolidated-vs-Standalone Freeze & Q1 Margin Drop: Consolidated page froze at Mar 2025; live Standalone FY26/TTM PAT fell -9.8% (\u20b9297 Cr \u2192 \u20b9287 Cr \u2192 \u20b9268 Cr) and Q1 Jun 2026 PAT dropped -35.7% YoY."
     }
   ],
-  "last_scuttlebutt_sync": "2026-12-11 20:40:42"
+  "last_scuttlebutt_sync": "2026-12-12 06:14:10"
 }
