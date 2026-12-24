@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-24 11:19:04 IST",
+  "last_updated": "2026-12-24 19:18:13 IST",
   "brent_crude": {
-    "value": 88.3,
+    "value": 88.22,
     "unit": "USD/bbl",
     "percentile_10yr": 94.0,
     "verdict": "NORMAL",
-    "trend": "-6.7% 1-MoM"
+    "trend": "-6.8% 1-MoM"
   },
   "us_10y": {
     "value": 5.03,
@@ -22,18 +22,18 @@
     "trend": "Anchored Domestic Cost of Capital"
   },
   "dxy": {
-    "value": 106.28,
+    "value": 106.06,
     "unit": "Index",
     "percentile_10yr": 61.1,
     "verdict": "STRONG DOLLAR",
-    "trend": "+2.5% 1-MoM"
+    "trend": "+2.3% 1-MoM"
   },
   "usdinr": {
-    "value": 92.92,
+    "value": 92.83,
     "unit": "INR",
     "percentile_10yr": 98.5,
     "verdict": "TAILWIND FOR EXPORTERS",
-    "trend": "+0.1% 1-MoM"
+    "trend": "+0.0% 1-MoM"
   },
   "fii_dii_history": [
     {
@@ -6018,11 +6018,11 @@
     }
   ],
   "nifty_50": {
-    "value": 25280.4,
+    "value": 25526.0,
     "unit": "Index",
     "percentile_10yr": 75.0,
     "verdict": "CONSOLIDATION",
-    "trend": "-2.1% 1-MoM"
+    "trend": "-1.1% 1-MoM"
   },
   "daily_chart_history": [
     {
@@ -10518,11 +10518,11 @@
     },
     {
       "Date": "2026-12-24",
-      "Brent": 88.3,
+      "Brent": 88.22,
       "US10Y": 5.03,
-      "DXY": 106.28,
-      "USDINR": 92.92,
-      "Nifty50": 25280.4,
+      "DXY": 106.06,
+      "USDINR": 92.83,
+      "Nifty50": 25526.0,
       "IndiaGSec": 6.89
     }
   ],
