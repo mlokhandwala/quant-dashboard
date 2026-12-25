@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25 11:26:31",
+  "last_updated": "2026-12-25 19:07:01",
   "account_summary": {
     "client_id": "FN237119",
     "initial_capital": 60000.0,
@@ -127,7 +127,7 @@
       "Intrinsic_Value": 969.7,
       "MoS_Pct": 21.9,
       "Stop_Loss": 0.0,
-      "PE": 13.3,
+      "PE": 13.2,
       "Ex_Cash_PE": 14.6,
       "Avg_ROCE_Pct": 20.5,
       "Latest_ROCE_Pct": 24.5,
@@ -221,7 +221,7 @@
       "Intrinsic_Value": 1172.42,
       "MoS_Pct": 24.3,
       "Stop_Loss": 0.0,
-      "PE": 12.5,
+      "PE": 12.4,
       "Ex_Cash_PE": 14.4,
       "Avg_ROCE_Pct": 17.0,
       "Latest_ROCE_Pct": 19.4,
@@ -409,7 +409,7 @@
       "Intrinsic_Value": 3038.67,
       "MoS_Pct": -8.2,
       "Stop_Loss": 0.0,
-      "PE": 31.2,
+      "PE": 31.3,
       "Ex_Cash_PE": 33.0,
       "Avg_ROCE_Pct": 27.0,
       "Latest_ROCE_Pct": 26.6,
@@ -456,7 +456,7 @@
       "Intrinsic_Value": 4439.52,
       "MoS_Pct": -8.5,
       "Stop_Loss": 0.0,
-      "PE": 39.6,
+      "PE": 39.9,
       "Ex_Cash_PE": 34.4,
       "Avg_ROCE_Pct": 29.0,
       "Latest_ROCE_Pct": 32.0,
@@ -526,5 +526,5 @@
       "Reason": "Consolidated-vs-Standalone Freeze & Q1 Margin Drop: Consolidated page froze at Mar 2025; live Standalone FY26/TTM PAT fell -9.8% (\u20b9297 Cr \u2192 \u20b9287 Cr \u2192 \u20b9268 Cr) and Q1 Jun 2026 PAT dropped -35.7% YoY."
     }
   ],
-  "last_scuttlebutt_sync": "2026-12-25 11:26:31"
+  "last_scuttlebutt_sync": "2026-12-25 19:07:01"
 }
